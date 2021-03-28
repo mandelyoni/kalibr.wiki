@@ -1,9 +1,7 @@
 Welcome to the 
 
-# fff
-
-## gg
-
-
 
 ### kalibr wiki!
+
+
+For questions or comments, please open an issue on Github.
